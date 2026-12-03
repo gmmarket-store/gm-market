@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>G&M market | سوق جي آند إم</title>
+<meta name="description" content="G&M market: متجر إلكتروني لكل احتياجات البيت، بقالة، إلكترونيات، أزياء، منزل وجمال بأسعار مميزة وعروض يومية.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='42' font-size='26' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3EG%26M%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar">🚚 توصيل مجاني للطلبات فوق 200 ر.س &nbsp;|&nbsp; 🔒 الدفع عند الاستلام &nbsp;|&nbsp; ↩️ استرجاع خلال 14 يوم</div>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="logo" href="#/"><span class="logo-mark">G&amp;M</span><span class="logo-txt">market</span></a>
+    <form class="search" id="searchForm"><input id="q" type="search" placeholder="ابحث عن منتج..." aria-label="بحث"><button aria-label="بحث">🔍</button></form>
+    <a class="cart-btn" href="#/cart" aria-label="السلة">🛒 <span>السلة</span> <b id="cartCount">0</b></a>
+  </div>
+  <nav class="nav"><div class="wrap" id="nav"></div></nav>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="ftr">
+  <div class="wrap ftr-in">
+    <div><h4>G&amp;M market</h4><p>متجرك الموثوق لكل ما يحتاجه بيتك. جودة، سعر مناسب، وتوصيل سريع.</p></div>
+    <div><h4>خدمة العملاء</h4><p>واتساب: <span dir="ltr">+966 5X XXX XXXX</span></p><p>البريد: support@gm-market.example</p><p>من السبت إلى الخميس، 9 ص - 10 م</p></div>
+    <div><h4>معلومات</h4><p>سياسة الاسترجاع</p><p>الشحن والتوصيل</p><p>الشروط والأحكام</p><p>سياسة الخصوصية</p></div>
+  </div>
+  <div class="copy">© 2026 G&amp;M market. جميع الحقوق محفوظة. (متجر تجريبي)</div>
+</footer>
+<div id="toast" class="toast"></div>
+<script src="assets.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script>twemojify(document.querySelector(".topbar"));twemojify(document.querySelector(".hdr"));twemojify(document.querySelector(".ftr"))</script>
+</body>
+</html>
