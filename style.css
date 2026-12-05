@@ -66,12 +66,12 @@ select:focus,input:focus,textarea:focus{outline:0;border-color:rgba(34,211,238,.
 .qty{display:flex;align-items:center;gap:8px;margin:14px 0}.qty button{width:36px;height:36px;border-radius:8px;border:1px solid var(--bd);background:rgba(148,178,255,.1);color:var(--tx);font-size:20px;cursor:pointer;transition:.2s}.qty button:hover{border-color:rgba(34,211,238,.5);color:var(--neon)}
 .qty span{min-width:30px;text-align:center;font-weight:700}
 .tag{display:inline-block;background:rgba(34,211,238,.12);color:var(--neon);border:1px solid rgba(34,211,238,.35);border-radius:8px;padding:2px 10px;font-size:13px;margin-inline-end:6px}
-.cartwrap{display:grid;grid-template-columns:2fr 1fr;gap:20px}
+.cartwrap{display:grid;grid-template-columns:2fr 1fr;gap:20px}.cartwrap>*{min-width:0}
 .box{background:var(--glass);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);border:1px solid var(--bd);border-radius:16px;padding:18px}
 .row{display:grid;grid-template-columns:70px 1fr auto auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--bd)}
 .row .pic{height:60px;width:70px;font-size:36px;border-radius:10px}
 .row .rm{background:none;border:0;color:var(--red);cursor:pointer;font-size:18px}
-.sum div{display:flex;justify-content:space-between;padding:6px 0}.sum .tot{font-weight:800;font-size:19px;border-top:2px solid var(--bd);margin-top:6px;padding-top:10px}.sum .tot span:last-child{color:var(--neon)}
+.sum>div:not(.form){display:flex;justify-content:space-between;padding:6px 0}.sum .tot{font-weight:800;font-size:19px;border-top:2px solid var(--bd);margin-top:6px;padding-top:10px}.sum .tot span:last-child{color:var(--neon)}
 .form{display:grid;gap:10px;margin-top:12px}.empty{text-align:center;padding:60px 10px;color:var(--mu)}.empty div{font-size:70px}
 .ftr{background:rgba(5,9,22,.75);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);color:#a9badb;margin-top:20px;border-top:1px solid var(--bd)}
 .ftr-in{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding-top:30px;padding-bottom:20px}.ftr h4{color:#fff;margin:0 0 8px}.ftr p{margin:4px 0;font-size:14px}
